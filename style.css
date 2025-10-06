@@ -1,0 +1,76 @@
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: helvetica;
+}
+
+#btncontainer{
+    text-align: center;
+
+}
+
+
+.decrease{
+    background-color: red;
+    color: white;
+    border: 1px solid red;
+    height: 30px;
+    border-radius: 15px;
+    transition: background-color 0.25s;
+}
+
+.decrease:hover{
+    background-color: gray;
+    color: white;
+    border: 1px solid gray;
+    height: 32px;
+    width: 73px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.reset{
+    background-color: yellow;
+    color: black;
+    border: 1px solid yellow;
+    height: 30px;
+    width: 71px;
+    border-radius: 15px;
+    transition: background-color 0.25s;
+}
+
+.reset:hover{
+    background-color: gray;
+    color: white;
+    border: 1px solid gray;
+    height: 32px;
+    width: 73px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.increase{
+    background-color: green;
+    color: white;
+    border: 1px solid green;
+    height: 30px;
+    width: 71px;
+    border-radius: 15px;
+    transition: background-color 0.25s;
+}
+
+.increase:hover{
+    background-color: gray;
+    color: white;
+    border: 1px solid gray;
+    height: 32px;
+    width: 73px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.copyright{
+    text-align: center;
+    padding: 100px;
+}
